@@ -12,7 +12,7 @@ export const externalLinks = {
     'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=4uHGy7umAkC73G2okqBRpyxBj1RzyhJNn5DfxMaoE5pUMzBZRDA0S1RaN1VVUlpPSVdGOTVURTgyNy4u',
   schoolRegistrationForm: '/downloads/BIPHMUN 2027 School Registration Form.xlsx',
   chairApplication:
-    'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=4uHGy7umAkC73G2okqBRpyxBj1RzyhJNn5DfxMaoE5pUNVRRQkVQMkhUUUlHOExaQTBDSUY0UTZGQS4u',
+    'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=4uHGy7umAkC73G2okqBRpyxBj1RzyhJNn5DfxMaoE5pUMUZDWkRZNzlDQUpCQjQ1T0xJSTc0TVRTVy4u',
   volunteerRegistration:
     'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=4uHGy7umAkC73G2okqBRpyxBj1RzyhJNn5DfxMaoE5pUMkxaVjQ0WUcxQjNCRlJPQ1ZDNzJKUVBBWS4u',
   delegateHandbook: '#',
